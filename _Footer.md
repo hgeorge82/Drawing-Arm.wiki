@@ -30,7 +30,8 @@ The design started of as an exact copy of another arm, but materials were limite
 There are 4 colored wires, Green, Yellow, Red, and Gray and on the CNC shield there are A1/A2 pins and B1/B2 pins. Red goes to A2 and Yellow goes to A1 while Grey goes to B2 and Green goes to B1
 [Wiring](https://github.com/hgeorge82/Drawing-Arm/blob/main/images/Wiring.png)![Wiring](https://github.com/hgeorge82/Drawing-Arm/blob/main/images/Up%20close%20wiring.png)
 
-- Design arm
+- Design 
+
 The arm will be controlled using two stepper motors. Either a servo on the end of the arm to control the writing utensil, or have the arm on a  base to reduce weight on the arm. The drawing part of the arm will be connected with a gear and will be moved with belts. One stepper motor has a connectable piece to the first layer of the arm. On the other segment a stepper motor is placed using a mount. The two layers are connected using standoffs. The actual drawing part is connected using a mm gear and a belt. On the end of that drawing part there's a a servo attached which will control the drawing utensil.  spur gear 50 teeth
 
 
