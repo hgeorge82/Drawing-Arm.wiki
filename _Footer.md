@@ -32,7 +32,7 @@ There are 4 colored wires, Green, Yellow, Red, and Gray and on the CNC shield th
 
 - Design 
 
-The arm will be controlled using two stepper motors. Either a servo on the end of the arm to control the writing utensil, or have the arm on a  base to reduce weight on the arm. The drawing part of the arm will be connected with a gear and will be moved with belts. One stepper motor has a connectable piece to the first layer of the arm. On the other segment a stepper motor is placed using a mount. The two layers are connected using standoffs. The actual drawing part is connected using a mm gear and a belt. On the end of that drawing part there's a a servo attached which will control the drawing utensil.  spur gear 50 teeth
+The arm will be controlled using two stepper motors. Either a servo on the end of the arm to control the writing utensil, or have the arm on a  base to reduce weight on the arm. The drawing part of the arm will be connected with a gear and will be moved with belts. One stepper motor has a connectable piece to the first layer of the arm. On the other segment a stepper motor is placed using a mount. The two layers are connected using standoffs. The actual drawing part is connected using a mm spur gear with 50 teeth and a belt. On the end of that drawing part there's a a servo attached which will control the drawing utensil. 
 
 
 
