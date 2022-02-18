@@ -22,7 +22,7 @@ This is the universal G code, using this code we input the stepper motor code wh
 Import g code, a small sketch to help
 
 - Prototype/plan arm
-![Onshape link](https://github.com/hgeorge82/Drawing-Arm/blob/main/images/Assembled%203D%20arm.png) ![Gif](https://github.com/hgeorge82/Drawing-Arm/blob/main/images/SM2.gif)![Gif](https://github.com/hgeorge82/Drawing-Arm/blob/main/images/SM.gif) 
+[Onshape Link](https://cvilleschools.onshape.com/documents/90eec8ce9347071a23da6ff8/w/5e25fa67b4affd436208f593/e/c3920ec5b868799cd839cf0a) ![Gif](https://github.com/hgeorge82/Drawing-Arm/blob/main/images/SM2.gif)![Gif](https://github.com/hgeorge82/Drawing-Arm/blob/main/images/SM.gif) 
 
 The design started of as an exact copy of another arm, but materials were limited and plans didn't work out. Eventually we made an easier version as shown in the picture above. This version has two pieces of acrylic with one stepper motor on one of them. 
 
