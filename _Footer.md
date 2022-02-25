@@ -14,7 +14,7 @@ To make a SCARA drawing arm that will draw an image, specifically the sigma lab 
 - 2 stepper motors
 - A servo 
 - Acrylic 3mm
-- 3D printed part...
+- 3D printed parts
 - Arduino
 - Arduino CNC shield
 - Stepper motor driver board
