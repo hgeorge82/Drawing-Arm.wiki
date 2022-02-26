@@ -50,8 +50,8 @@ The arm will be controlled using two stepper motors. Either a servo on the end o
 ## Final Design
 
 ![Final Design](https://github.com/hgeorge82/Drawing-Arm/blob/main/images/Final.png)  
-![]()
-![]()
+![Halfway finished design](https://github.com/hgeorge82/Drawing-Arm/blob/main/images/IRL_Final.png)
+
 
 ## Problems we encountered 
 
