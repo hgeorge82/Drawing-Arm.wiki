@@ -27,6 +27,7 @@ We realized coding this was going to be hard, so using a GRBL repository, we fou
 
 This is the universal G code and the GRBL repo. Following the instructions with this link 
 [GRBL instructions](https://howtomechatronics.com/tutorials/how-to-setup-grbl-control-cnc-machine-with-arduino) it was pretty simple to understand. The universal G code takes the GRBL and transfers it, so instead of drawing lines, it draws an image. Using the X and Y coordinates the drawing utensil can go to any part of the paper. This is basically the "code" we needed for the stepper motors to work. The "code" is just the GRBL being installed onto Arduino. 
+
 ![GRBL SCARA on Arduino](https://github.com/hgeorge82/Drawing-Arm/blob/main/images/grbl%20.png) 
 
 
